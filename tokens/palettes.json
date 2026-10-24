@@ -1,0 +1,104 @@
+{
+  "emerald": {
+    "name": "Emerald Depth",
+    "mood": "Natural, calm, sophisticated",
+    "scale": {
+      "950": "#051F20",
+      "900": "#0B2B26",
+      "800": "#163832",
+      "700": "#235347",
+      "400": "#8EB69B",
+      "100": "#DAF1DE"
+    },
+    "dark": {
+      "background": "#051F20",
+      "surface": "#0B2B26",
+      "surface-raised": "#163832",
+      "border": "#235347",
+      "text": "#DAF1DE",
+      "text-muted": "#8EB69B",
+      "accent": "#8EB69B",
+      "accent-hover": "#DAF1DE",
+      "on-accent": "#051F20"
+    },
+    "light": {
+      "background": "#DAF1DE",
+      "surface": "#FFFFFF",
+      "surface-raised": "#DAF1DE",
+      "border": "#8EB69B",
+      "text": "#051F20",
+      "text-muted": "#163832",
+      "accent": "#235347",
+      "accent-hover": "#163832",
+      "on-accent": "#DAF1DE"
+    }
+  },
+  "mauve": {
+    "name": "Mauve Dusk",
+    "mood": "Warm, soft, elegant",
+    "scale": {
+      "950": "#3E3239",
+      "900": "#6B5560",
+      "800": "#9E8189",
+      "700": "#C7A9A3",
+      "400": "#E8D2C4",
+      "100": "#F7EFE7"
+    },
+    "dark": {
+      "background": "#3E3239",
+      "surface": "#6B5560",
+      "surface-raised": "#9E8189",
+      "border": "#9E8189",
+      "text": "#F7EFE7",
+      "text-muted": "#E8D2C4",
+      "accent": "#C7A9A3",
+      "accent-hover": "#E8D2C4",
+      "on-accent": "#3E3239"
+    },
+    "light": {
+      "background": "#F7EFE7",
+      "surface": "#FFFFFF",
+      "surface-raised": "#E8D2C4",
+      "border": "#C7A9A3",
+      "text": "#3E3239",
+      "text-muted": "#6B5560",
+      "accent": "#6B5560",
+      "accent-hover": "#3E3239",
+      "on-accent": "#F7EFE7"
+    }
+  },
+  "slate": {
+    "name": "Midnight Slate",
+    "mood": "Cool, focused, professional",
+    "scale": {
+      "950": "#06141B",
+      "900": "#11212D",
+      "800": "#253745",
+      "700": "#4A5C6A",
+      "400": "#9BA8AB",
+      "100": "#CCD0CF"
+    },
+    "dark": {
+      "background": "#06141B",
+      "surface": "#11212D",
+      "surface-raised": "#253745",
+      "border": "#4A5C6A",
+      "text": "#CCD0CF",
+      "text-muted": "#9BA8AB",
+      "accent": "#9BA8AB",
+      "accent-hover": "#CCD0CF",
+      "on-accent": "#06141B"
+    },
+    "light": {
+      "background": "#CCD0CF",
+      "surface": "#FFFFFF",
+      "surface-raised": "#CCD0CF",
+      "border": "#9BA8AB",
+      "text": "#06141B",
+      "text-muted": "#253745",
+      "accent": "#253745",
+      "accent-hover": "#11212D",
+      "on-accent": "#CCD0CF"
+    }
+  }
+}

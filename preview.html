@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en" data-palette="emerald">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Palette Preview</title>
+  <link rel="stylesheet" href="css/palettes.css">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 32px 16px; min-height: 100vh;
+      font: 16px/1.5 system-ui, sans-serif;
+      background: var(--color-background); color: var(--color-text);
+      transition: background .2s, color .2s;
+    }
+    main { max-width: 720px; margin: 0 auto; display: grid; gap: 20px; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; }
+    button {
+      font: inherit; padding: 8px 16px; border-radius: 999px; cursor: pointer;
+      border: 1px solid var(--color-border); background: var(--color-surface); color: var(--color-text);
+    }
+    button[aria-pressed="true"], .primary {
+      background: var(--color-accent); color: var(--color-on-accent); border-color: var(--color-accent);
+    }
+    .primary:hover { background: var(--color-accent-hover); }
+    .card {
+      background: var(--color-surface); border: 1px solid var(--color-border);
+      border-radius: 16px; padding: 20px; display: grid; gap: 12px;
+    }
+    .raised { background: var(--color-surface-raised); border-radius: 12px; padding: 12px 16px; }
+    .muted { color: var(--color-text-muted); margin: 0; }
+    h1, h2 { margin: 0; }
+    .swatches { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
+    .swatch { height: 56px; border-radius: 999px; border: 1px solid var(--color-border); }
+    .swatch-label { font: 11px ui-monospace, monospace; text-align: center; color: var(--color-text-muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="controls" id="palettes">
+      <button data-p="emerald">Emerald Depth</button>
+      <button data-p="mauve">Mauve Dusk</button>
+      <button data-p="slate">Midnight Slate</button>
+    </div>
+    <div class="controls" id="themes">
+      <button data-t="">System</button>
+      <button data-t="light">Light</button>
+      <button data-t="dark">Dark</button>
+    </div>
+
+    <section class="card">
+      <h1 id="title">Emerald Depth</h1>
+      <p class="muted">Muted supporting text sits on the surface colour.</p>
+      <div class="raised">A raised element, such as a callout or selected row.</div>
+      <div class="controls">
+        <button class="primary">Primary action</button>
+        <button>Secondary</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Scale</h2>
+      <div class="swatches" id="swatches"></div>
+    </section>
+  </main>
+
+  <script>
+    const root = document.documentElement;
+    const steps = ['950', '900', '800', '700', '400', '100'];
+    const names = { emerald: 'Emerald Depth', mauve: 'Mauve Dusk', slate: 'Midnight Slate' };
+
+    function render() {
+      const p = root.dataset.palette, t = root.dataset.theme || '';
+      document.getElementById('title').textContent = names[p];
+      document.querySelectorAll('[data-p]').forEach(b => b.setAttribute('aria-pressed', b.dataset.p === p));
+      document.querySelectorAll('[data-t]').forEach(b => b.setAttribute('aria-pressed', b.dataset.t === t));
+      const styles = getComputedStyle(root);
+      document.getElementById('swatches').innerHTML = steps.map(s => {
+        const hex = styles.getPropertyValue(`--color-${p}-${s}`).trim();
+        return `<div><div class="swatch" style="background:${hex}"></div><div class="swatch-label">${hex}</div></div>`;
+      }).join('');
+    }
+
+    document.getElementById('palettes').onclick = e => {
+      if (e.target.dataset.p) { root.dataset.palette = e.target.dataset.p; render(); }
+    };
+    document.getElementById('themes').onclick = e => {
+      if (!('t' in e.target.dataset)) return;
+      if (e.target.dataset.t) root.dataset.theme = e.target.dataset.t; else delete root.dataset.theme;
+      render();
+    };
+    render();
+  </script>
+</body>
+</html>

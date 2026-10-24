@@ -1,0 +1,153 @@
+/*
+ * UI color palettes — light & dark modes.
+ *
+ * Usage: <html data-palette="emerald|mauve|slate" data-theme="light|dark">
+ * Omit data-theme to follow the OS setting (prefers-color-scheme).
+ */
+
+/* Emerald Depth — natural, calm, sophisticated */
+[data-palette="emerald"] {
+  --color-emerald-950: #051F20;
+  --color-emerald-900: #0B2B26;
+  --color-emerald-800: #163832;
+  --color-emerald-700: #235347;
+  --color-emerald-400: #8EB69B;
+  --color-emerald-100: #DAF1DE;
+}
+
+[data-palette="emerald"],
+[data-palette="emerald"][data-theme="light"] {
+  --color-background: #DAF1DE;
+  --color-surface: #FFFFFF;
+  --color-surface-raised: #DAF1DE;
+  --color-border: #8EB69B;
+  --color-text: #051F20;
+  --color-text-muted: #163832;
+  --color-accent: #235347;
+  --color-accent-hover: #163832;
+  --color-on-accent: #DAF1DE;
+}
+
+[data-palette="emerald"][data-theme="dark"] {
+  --color-background: #051F20;
+  --color-surface: #0B2B26;
+  --color-surface-raised: #163832;
+  --color-border: #235347;
+  --color-text: #DAF1DE;
+  --color-text-muted: #8EB69B;
+  --color-accent: #8EB69B;
+  --color-accent-hover: #DAF1DE;
+  --color-on-accent: #051F20;
+}
+
+@media (prefers-color-scheme: dark) {
+  [data-palette="emerald"]:not([data-theme="light"]) {
+    --color-background: #051F20;
+    --color-surface: #0B2B26;
+    --color-surface-raised: #163832;
+    --color-border: #235347;
+    --color-text: #DAF1DE;
+    --color-text-muted: #8EB69B;
+    --color-accent: #8EB69B;
+    --color-accent-hover: #DAF1DE;
+    --color-on-accent: #051F20;
+  }
+}
+
+/* Mauve Dusk — warm, soft, elegant */
+[data-palette="mauve"] {
+  --color-mauve-950: #3E3239;
+  --color-mauve-900: #6B5560;
+  --color-mauve-800: #9E8189;
+  --color-mauve-700: #C7A9A3;
+  --color-mauve-400: #E8D2C4;
+  --color-mauve-100: #F7EFE7;
+}
+
+[data-palette="mauve"],
+[data-palette="mauve"][data-theme="light"] {
+  --color-background: #F7EFE7;
+  --color-surface: #FFFFFF;
+  --color-surface-raised: #E8D2C4;
+  --color-border: #C7A9A3;
+  --color-text: #3E3239;
+  --color-text-muted: #6B5560;
+  --color-accent: #6B5560;
+  --color-accent-hover: #3E3239;
+  --color-on-accent: #F7EFE7;
+}
+
+[data-palette="mauve"][data-theme="dark"] {
+  --color-background: #3E3239;
+  --color-surface: #6B5560;
+  --color-surface-raised: #9E8189;
+  --color-border: #9E8189;
+  --color-text: #F7EFE7;
+  --color-text-muted: #E8D2C4;
+  --color-accent: #C7A9A3;
+  --color-accent-hover: #E8D2C4;
+  --color-on-accent: #3E3239;
+}
+
+@media (prefers-color-scheme: dark) {
+  [data-palette="mauve"]:not([data-theme="light"]) {
+    --color-background: #3E3239;
+    --color-surface: #6B5560;
+    --color-surface-raised: #9E8189;
+    --color-border: #9E8189;
+    --color-text: #F7EFE7;
+    --color-text-muted: #E8D2C4;
+    --color-accent: #C7A9A3;
+    --color-accent-hover: #E8D2C4;
+    --color-on-accent: #3E3239;
+  }
+}
+
+/* Midnight Slate — cool, focused, professional */
+[data-palette="slate"] {
+  --color-slate-950: #06141B;
+  --color-slate-900: #11212D;
+  --color-slate-800: #253745;
+  --color-slate-700: #4A5C6A;
+  --color-slate-400: #9BA8AB;
+  --color-slate-100: #CCD0CF;
+}
+
+[data-palette="slate"],
+[data-palette="slate"][data-theme="light"] {
+  --color-background: #CCD0CF;
+  --color-surface: #FFFFFF;
+  --color-surface-raised: #CCD0CF;
+  --color-border: #9BA8AB;
+  --color-text: #06141B;
+  --color-text-muted: #253745;
+  --color-accent: #253745;
+  --color-accent-hover: #11212D;
+  --color-on-accent: #CCD0CF;
+}
+
+[data-palette="slate"][data-theme="dark"] {
+  --color-background: #06141B;
+  --color-surface: #11212D;
+  --color-surface-raised: #253745;
+  --color-border: #4A5C6A;
+  --color-text: #CCD0CF;
+  --color-text-muted: #9BA8AB;
+  --color-accent: #9BA8AB;
+  --color-accent-hover: #CCD0CF;
+  --color-on-accent: #06141B;
+}
+
+@media (prefers-color-scheme: dark) {
+  [data-palette="slate"]:not([data-theme="light"]) {
+    --color-background: #06141B;
+    --color-surface: #11212D;
+    --color-surface-raised: #253745;
+    --color-border: #4A5C6A;
+    --color-text: #CCD0CF;
+    --color-text-muted: #9BA8AB;
+    --color-accent: #9BA8AB;
+    --color-accent-hover: #CCD0CF;
+    --color-on-accent: #06141B;
+  }
+}
